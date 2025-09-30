@@ -1,0 +1,29 @@
+NOTE: Profile Image Required
+================================
+
+The MainWindow.xaml file references a profile image file named "profile.png".
+
+To complete the application setup:
+
+1. Find or create a profile picture (any image will work)
+2. Save it as "profile.png" in this directory
+3. In Visual Studio:
+   - Right-click the project
+   - Select "Add > Existing Item"
+   - Choose your profile.png file
+   - Select the image in Solution Explorer
+   - In Properties window, set "Build Action" to "Resource"
+
+Alternatively, you can:
+- Use any image filename and update Line 46 in MainWindow.xaml:
+  Change: Source="profile.png"
+  To: Source="your-image-name.jpg"
+
+Recommended image specs:
+- Square aspect ratio (e.g., 300x300 pixels)
+- JPG or PNG format
+- Reasonable file size (< 1MB)
+
+The image will be displayed in a circular frame (120x120 pixels).
+
+If no image is added, the Image control will appear empty but the rest of the application will function normally.
