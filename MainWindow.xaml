@@ -103,7 +103,7 @@
                         Padding="15"
                         Margin="0,20,0,0">
                     <StackPanel>
-                        <TextBlock Text="Skills & Technologies" 
+                        <TextBlock Text="Skills &amp; Technologies" 
                                    FontSize="16" 
                                    FontWeight="Bold" 
                                    Foreground="#2C3E50"
@@ -121,11 +121,11 @@
                                    FontSize="13" 
                                    Foreground="#34495E"
                                    Margin="0,3,0,3"/>
-                        <TextBlock Text="• SQL Server & Entity Framework" 
+                        <TextBlock Text="• SQL Server &amp; Entity Framework" 
                                    FontSize="13" 
                                    Foreground="#34495E"
                                    Margin="0,3,0,3"/>
-                        <TextBlock Text="• Git & GitHub" 
+                        <TextBlock Text="• Git &amp; GitHub" 
                                    FontSize="13" 
                                    Foreground="#34495E"
                                    Margin="0,3,0,3"/>
